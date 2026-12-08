@@ -1,0 +1,210 @@
+/* ==========================================================================
+   VIDYUTX — CSS3 MOTION ARCHITECTURE
+   Smooth, intentional, hardware-accelerated transform & opacity animations
+   ========================================================================== */
+
+/* Page Entrance */
+body.vx-body {
+  animation: vxPageFadeIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes vxPageFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Staggered Hero Text Reveal */
+.hero-stagger {
+  opacity: 0;
+  transform: translateY(22px);
+  animation: vxHeroRise 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero-stagger:nth-child(1) { animation-delay: 0.08s; }
+.hero-stagger:nth-child(2) { animation-delay: 0.18s; }
+.hero-stagger:nth-child(3) { animation-delay: 0.30s; }
+.hero-stagger:nth-child(4) { animation-delay: 0.42s; }
+.hero-stagger:nth-child(5) { animation-delay: 0.54s; }
+
+.hero-visual-reveal {
+  opacity: 0;
+  transform: scale(0.95) translateY(18px);
+  animation: vxHeroVisualIn 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards;
+}
+
+@keyframes vxHeroRise {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes vxHeroVisualIn {
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Ambient Hero Glow Drift */
+.vx-ambient-orb-red {
+  animation: vxOrbDriftA 14s ease-in-out infinite alternate;
+}
+
+.vx-ambient-orb-orange {
+  animation: vxOrbDriftB 16s ease-in-out infinite alternate;
+}
+
+@keyframes vxOrbDriftA {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate(-35px, 28px) scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes vxOrbDriftB {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.75;
+  }
+  100% {
+    transform: translate(30px, -24px) scale(1.1);
+    opacity: 0.95;
+  }
+}
+
+/* Scroll Wheel Cue */
+.vx-scroll-wheel {
+  animation: vxScrollCue 2s ease-in-out infinite;
+}
+
+@keyframes vxScrollCue {
+  0% {
+    opacity: 0.95;
+    transform: translateY(0);
+  }
+  70% {
+    opacity: 0.2;
+    transform: translateY(11px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(11px);
+  }
+}
+
+/* Scroll-Triggered Reveals (controlled via IntersectionObserver in animations.js) */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered Product Card Entrance */
+.vx-card-enter {
+  opacity: 0;
+  transform: translateY(22px) scale(0.985);
+  animation: vxCardEnter 0.58s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes vxCardEnter {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Warranty Shield Subtle Orbit & Pulse */
+.vx-ring-1 {
+  animation: vxSlowRotate 26s linear infinite;
+}
+
+.vx-ring-2 {
+  animation: vxShieldPulse 3.8s ease-in-out infinite;
+}
+
+@keyframes vxSlowRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes vxShieldPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.9;
+  }
+}
+
+/* Distribution Network Route & Node Pulse */
+.vx-route-line {
+  animation: vxRouteFlow 18s linear infinite;
+}
+
+@keyframes vxRouteFlow {
+  from {
+    stroke-dashoffset: 120;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.vx-pulse-dot,
+.vx-node-pulse {
+  animation: vxNodePulse 2.8s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes vxNodePulse {
+  0%, 100% {
+    transform: scale(0.92);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 1;
+  }
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal-up,
+  .hero-stagger,
+  .hero-visual-reveal,
+  .vx-card-enter {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

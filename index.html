@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08090B" />
+  <title>VIDYUTX — Fast. Powerful. Reliable. | Premium Mobile Accessories</title>
+  <meta
+    name="description"
+    content="VidyutX is an Indian mobile accessories brand founded in February 2023 in Belagavi, Karnataka, offering imported premium charging cables (45W to 120W MAX), wireless neckbands, and TWS earbuds backed by a 6-month no-questions-asked replacement warranty."
+  />
+  <link rel="icon" type="image/png" href="assets/img/logo/vidyutx-favicon.png" />
+
+  <!-- Fonts: Cambria (Headings, system font; Caladea is its web fallback) & Roboto (Content) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Caladea:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- Custom Design System, Animations & Responsive CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body class="vx-body">
+
+  <!-- Scroll Progress Indicator -->
+  <div class="vx-scroll-progress" id="scrollProgress" aria-hidden="true">
+    <div class="vx-scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- =========================================================
+       SECTION 01 — PREMIUM NAVBAR
+       ========================================================= -->
+  <header class="vx-header">
+    <nav class="navbar navbar-expand-xl vx-navbar fixed-top" id="mainNavbar" aria-label="Primary Navigation">
+      <div class="container-xxl px-3 px-md-4">
+        <!-- Brand Logo -->
+        <a class="navbar-brand vx-brand" href="#home" aria-label="VidyutX Home">
+          <img
+            src="assets/img/logo/vidyutx-logo.png"
+            alt="VIDYUTX Official Logo"
+            class="vx-brand-logo"
+            width="44"
+            height="41"
+          />
+          <span class="vx-brand-text">
+            <span class="vx-brand-name">VIDYUT<span class="text-vx-red">X</span></span>
+            <span class="vx-brand-sub">FAST. POWERFUL. RELIABLE.</span>
+          </span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          class="navbar-toggler vx-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="vx-hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto align-items-xl-center vx-nav-list">
+            <li class="nav-item">
+              <a class="nav-link vx-nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link vx-nav-link" href="#about">About Us</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link vx-nav-link dropdown-toggle"
+                href="#categories"
+                id="productsDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Products
+              </a>
+              <ul class="dropdown-menu vx-dropdown-menu" aria-labelledby="productsDropdown">
+                <li>
+                  <a class="dropdown-item vx-dropdown-item" href="#categories">
+                    <span class="vx-dd-title">Product Categories</span>
+                    <span class="vx-dd-meta">16 Official Retail SKUs</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item vx-dropdown-item" href="#cables">
+                    <span class="vx-dd-title">Charging Cables</span>
+                    <span class="vx-dd-meta">11 SKUs • 45W to 120W MAX</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item vx-dropdown-item" href="#audio">
+                    <span class="vx-dd-title">Wireless Audio</span>
+                    <span class="vx-dd-meta">5 SKUs • Neckbands &amp; TWS</span>
+                  </a>
+                </li>
+                <li><hr class="dropdown-divider vx-dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item vx-dropdown-item" href="#spec-table">
+                    <span class="vx-dd-title">Quick-Reference Spec Table</span>
+                    <span class="vx-dd-meta">Complete Dealer MRP Matrix</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link vx-nav-link" href="#cables">Charging Cables</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link vx-nav-link" href="#audio">Wireless Audio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link vx-nav-link" href="#warranty">Warranty</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link vx-nav-link" href="#dealer-advantage">Dealer Support</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link vx-nav-link" href="#contact">Contact Us</a>
+            </li>
+          </ul>
+
+          <div class="vx-nav-cta-wrap mt-3 mt-xl-0">
+            <a href="#become-dealer" class="btn vx-btn-primary vx-btn-sm">
+              <span>Become a Dealer</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 02 — CINEMATIC HERO SECTION
+         ========================================================= -->
+    <section class="vx-hero" id="home">
+      <!-- Ambient Background Layers -->
+      <div class="vx-hero-ambient" aria-hidden="true">
+        <div class="vx-ambient-orb vx-ambient-orb-red"></div>
+        <div class="vx-ambient-orb vx-ambient-orb-orange"></div>
+        <div class="vx-hero-grid"></div>
+      </div>
+
+      <div class="container-xxl px-3 px-md-4 position-relative z-2">
+        <div class="row align-items-center gy-5 vx-hero-row">
+          <!-- Hero Editorial Copy -->
+          <div class="col-lg-6">
+            <div class="vx-hero-copy">
+              <div class="vx-eyebrow hero-stagger">
+                <span class="vx-eyebrow-dot"></span>
+                <span>FAST. POWERFUL. RELIABLE.</span>
+              </div>
+
+              <h1 class="vx-hero-title hero-stagger">
+                POWER YOUR WORLD.<br />
+                <span class="vx-text-gradient">WITHOUT LIMITS.</span>
+              </h1>
+
+              <p class="vx-hero-subtitle hero-stagger">
+                Discover premium charging and wireless audio accessories engineered for performance,
+                reliability, and everyday convenience.
+              </p>
+
+              <div class="vx-hero-actions hero-stagger">
+                <a href="#categories" class="btn vx-btn-primary vx-btn-lg">
+                  <span>Explore Products</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+                <a href="#become-dealer" class="btn vx-btn-outline vx-btn-lg">
+                  <span>Become a Dealer</span>
+                </a>
+              </div>
+
+              <!-- Verified Brochure Highlights -->
+              <div class="vx-hero-specs hero-stagger">
+                <div class="vx-hero-spec-item">
+                  <span class="vx-spec-val text-vx-orange">120W MAX</span>
+                  <span class="vx-spec-lbl">Charging Lineup</span>
+                </div>
+                <div class="vx-hero-spec-divider" aria-hidden="true"></div>
+                <div class="vx-hero-spec-item">
+                  <span class="vx-spec-val">60H / BT 5.3</span>
+                  <span class="vx-spec-lbl">Wireless Audio</span>
+                </div>
+                <div class="vx-hero-spec-divider" aria-hidden="true"></div>
+                <div class="vx-hero-spec-item">
+                  <span class="vx-spec-val text-vx-red">6-MONTH</span>
+                  <span class="vx-spec-lbl">Replacement Warranty</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual: Interactive Power Animation (canvas, js/animations.js) -->
+          <div class="col-lg-6">
+            <div class="vx-power-stage hero-visual-reveal" id="vxPowerStage" role="img" aria-label="Animated VidyutX power platform showing 45W, 65W, 100W and 120W charging levels">
+              <canvas id="vxPowerCanvas"></canvas>
+              <div class="vx-power-chip vx-power-chip-1" data-depth="26"><b>6-Month</b> Warranty</div>
+              <div class="vx-power-chip vx-power-chip-2" data-depth="18"><b>No-questions</b> replacement</div>
+              <div class="vx-power-hint">Hover or tap a power level</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#about" class="vx-scroll-indicator" aria-label="Scroll to About VidyutX">
+        <span class="vx-scroll-mouse">
+          <span class="vx-scroll-wheel"></span>
+        </span>
+        <span class="vx-scroll-text">Scroll to Explore</span>
+      </a>
+    </section>
+
+    <!-- Brand Highlights Marquee (black band between Hero and About) -->
+    <section class="vx-marquee-wrap" aria-label="VidyutX highlights">
+      <div class="vx-marquee">
+        <div class="vx-marquee-track">
+          <ul class="vx-marquee-group">
+        <li>120W MAX Fast Charging</li>
+        <li>Bluetooth 5.3 Audio</li>
+        <li>Up to 60H Playback</li>
+        <li>6-Month No-Questions-Asked Replacement</li>
+        <li>16 Retail SKUs</li>
+        <li>Imported Premium Quality</li>
+          </ul>
+          <ul class="vx-marquee-group" aria-hidden="true">
+        <li>120W MAX Fast Charging</li>
+        <li>Bluetooth 5.3 Audio</li>
+        <li>Up to 60H Playback</li>
+        <li>6-Month No-Questions-Asked Replacement</li>
+        <li>16 Retail SKUs</li>
+        <li>Imported Premium Quality</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 03 — ABOUT VIDYUTX
+         ========================================================= -->
+    <section class="vx-section vx-section-charcoal vx-light vx-theme-white" id="about">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="row align-items-center gy-5">
+          <!-- Editorial Narrative -->
+          <div class="col-lg-6 reveal-up">
+            <div class="vx-section-tag">ABOUT VIDYUTX</div>
+            <h2 class="vx-section-title">
+              BUILT FOR PERFORMANCE.<br />
+              <span class="text-vx-red">DESIGNED FOR TRUST.</span>
+            </h2>
+
+            <p class="vx-lead-text">
+              VidyutX is an Indian mobile accessories brand built around three pillars:
+              <strong>Fast, Powerful and Reliable.</strong>
+            </p>
+
+            <!-- Brand Foundation Details -->
+            <div class="vx-foundation-grid mt-4">
+              <div class="vx-foundation-item">
+                <span class="vx-foundation-label">Founder</span>
+                <span class="vx-foundation-val">Aniketan Kamati</span>
+              </div>
+              <div class="vx-foundation-item">
+                <span class="vx-foundation-label">Established</span>
+                <span class="vx-foundation-val">February 2023</span>
+              </div>
+              <div class="vx-foundation-item">
+                <span class="vx-foundation-label">Headquarters</span>
+                <span class="vx-foundation-val">Belagavi, Karnataka</span>
+              </div>
+              <div class="vx-foundation-item">
+                <span class="vx-foundation-label">Business Model</span>
+                <span class="vx-foundation-val">Retail Dealer &amp; Distributor Networks</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brand Pillars & Visual Card -->
+          <div class="col-lg-6 reveal-up" data-delay="120">
+            <div class="vx-about-panel">
+              <div class="vx-pillars-stack">
+                <article class="vx-pillar-card">
+                  <div class="vx-pillar-num">01</div>
+                  <div class="vx-pillar-content">
+                    <h3>FAST.</h3>
+                    <p>Charging cables from 45W to 120W MAX with VOOC, SuperVOOC and DASH/WARP support.</p>
+                  </div>
+                </article>
+
+                <article class="vx-pillar-card">
+                  <div class="vx-pillar-num">02</div>
+                  <div class="vx-pillar-content">
+                    <h3>POWERFUL.</h3>
+                    <p>13mm bass drivers, up to 60H playback and ENC calling clarity.</p>
+                  </div>
+                </article>
+
+                <article class="vx-pillar-card">
+                  <div class="vx-pillar-num">03</div>
+                  <div class="vx-pillar-content">
+                    <h3>RELIABLE.</h3>
+                    <p>Multi-layer protection, 15,000+ bend-tested designs and a 6-month replacement promise.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 04 — BRAND STATISTICS
+         ========================================================= -->
+    <section class="vx-stats-section vx-light vx-theme-tint" id="stats" aria-label="VidyutX Official Key Figures">
+      <div class="vx-section-divider" aria-hidden="true"></div>
+      <div class="container-xxl px-3 px-md-4">
+        <div class="vx-stats-grid">
+          <div class="vx-stat-card reveal-up">
+            <div class="vx-stat-value">
+              <span class="vx-counter" data-target="2023" data-duration="1200">0</span>
+            </div>
+            <div class="vx-stat-label">Founded</div>
+            <div class="vx-stat-sub">February 2023 • Belagavi</div>
+          </div>
+
+          <div class="vx-stat-card reveal-up" data-delay="80">
+            <div class="vx-stat-value">
+              <span class="vx-counter" data-target="16" data-duration="1100">0</span>
+            </div>
+            <div class="vx-stat-label">Retail SKUs</div>
+            <div class="vx-stat-sub">Complete Official Lineup</div>
+          </div>
+
+          <div class="vx-stat-card reveal-up" data-delay="160">
+            <div class="vx-stat-value">
+              <span class="vx-counter" data-target="11" data-duration="1100">0</span>
+            </div>
+            <div class="vx-stat-label">Charging Cables</div>
+            <div class="vx-stat-sub">45W to 120W MAX</div>
+          </div>
+
+          <div class="vx-stat-card reveal-up" data-delay="240">
+            <div class="vx-stat-value">
+              <span class="vx-counter" data-target="5" data-duration="900">0</span>
+            </div>
+            <div class="vx-stat-label">Audio Products</div>
+            <div class="vx-stat-sub">Neckbands &amp; TWS Earbuds</div>
+          </div>
+
+          <div class="vx-stat-card vx-stat-card-accent reveal-up" data-delay="320">
+            <div class="vx-stat-value">
+              <span class="vx-counter" data-target="6" data-duration="900">0</span><span class="vx-stat-unit"> Months</span>
+            </div>
+            <div class="vx-stat-label">Warranty</div>
+            <div class="vx-stat-sub">No-Questions-Asked Replacement</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 05 — PRODUCT CATEGORY SHOWCASE
+         ========================================================= -->
+    <section class="vx-section vx-section-black vx-light vx-theme-white" id="categories">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="vx-section-header text-center mx-auto reveal-up">
+          <div class="vx-section-tag">OFFICIAL PRODUCT LINEUP</div>
+          <h2 class="vx-section-title">
+            ENGINEERED FOR <span class="text-vx-red">EVERYDAY PERFORMANCE.</span>
+          </h2>
+          <p class="vx-body-text mx-auto vx-max-w-640">
+            Two specialized accessory categories crafted for high retail shelf appeal, dependable
+            daily endurance, and effortless dealer support.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <!-- Category 1: Premium Charging Cables -->
+          <div class="col-lg-6 reveal-up">
+            <article class="vx-category-card">
+              <div class="vx-category-header">
+                <span class="vx-cat-pill">CATEGORY 01 • 11 SKUS</span>
+                <span class="vx-cat-range text-vx-orange">45W TO 120W MAX</span>
+              </div>
+
+              <h3 class="vx-category-title">PREMIUM CHARGING CABLES</h3>
+
+              <ul class="vx-category-highlights">
+                <li>11 Official Products across USB-A to Micro-USB, USB-A to Type-C &amp; Type-C to Type-C</li>
+                <li>45W to 120W MAX high-current &amp; multi-protocol fast charging</li>
+                <li>TPE, Soft Silicon, Smart LED &amp; 15,000+ bend-tested Braided designs</li>
+              </ul>
+
+              <div class="vx-category-visual">
+                <div class="vx-cat-img-primary vx-studio-frame">
+                  <img
+                    src="assets/img/products/cables/120w-braided-premium-purple.jpg"
+                    alt="120W MAX Braided Premium C-to-C Cable"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="vx-cat-img-secondary vx-studio-frame">
+                  <img
+                    src="assets/img/products/cables/120w-smart-led-silicon-cable.jpg"
+                    alt="120W MAX Smart LED Silicon Cable"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+
+              <div class="vx-category-footer">
+                <span class="vx-cat-price-range">MRP ₹599/- to ₹1,299/-</span>
+                <a href="#cables" class="btn vx-btn-primary">
+                  <span>Explore Collection</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Category 2: Wireless Audio -->
+          <div class="col-lg-6 reveal-up" data-delay="120">
+            <article class="vx-category-card">
+              <div class="vx-category-header">
+                <span class="vx-cat-pill">CATEGORY 02 • 5 SKUS</span>
+                <span class="vx-cat-range text-vx-orange">BLUETOOTH 5.3</span>
+              </div>
+
+              <h3 class="vx-category-title">WIRELESS AUDIO</h3>
+
+              <ul class="vx-category-highlights">
+                <li>5 Official Products: 3 Wireless Neckbands &amp; 2 TWS Earbuds</li>
+                <li>Bluetooth 5.3 connectivity with 13mm deep bass &amp; dynamic drivers</li>
+                <li>Up to 60H neckband playback &amp; 30H–36H TWS total playback with ENC</li>
+              </ul>
+
+              <div class="vx-category-visual">
+                <div class="vx-cat-img-primary vx-studio-frame">
+                  <img
+                    src="assets/img/products/audio/60h-enc-calling-neckband.jpg"
+                    alt="60H ENC For Calling Neckband Gunmetal"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="vx-cat-img-secondary vx-studio-frame">
+                  <img
+                    src="assets/img/products/audio/xpods-tws-earbuds.jpg"
+                    alt="XPODS Wireless Earbuds TWS"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+
+              <div class="vx-category-footer">
+                <span class="vx-cat-price-range">MRP ₹1,999/- to ₹2,599/-</span>
+                <a href="#audio" class="btn vx-btn-primary">
+                  <span>Explore Collection</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 06 — WIRELESS AUDIO COLLECTION (5 SKUs)
+         ========================================================= -->
+    <section class="vx-section vx-section-charcoal vx-light vx-theme-tint" id="audio">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="vx-collection-header reveal-up">
+          <div>
+            <div class="vx-section-tag">WIRELESS AUDIO LINEUP • 5 SKUS</div>
+            <h2 class="vx-section-title mb-2">
+              WIRELESS <span class="text-vx-red">AUDIO COLLECTION</span>
+            </h2>
+            <p class="vx-body-text mb-0">
+              High-endurance Bluetooth 5.3 neckbands and ENC-equipped TWS earbuds built for calls, music, and travel.
+            </p>
+          </div>
+
+          <div class="vx-filter-pills" id="audioFilters" role="group" aria-label="Filter wireless audio products">
+            <button type="button" class="vx-filter-btn active" data-audio-filter="all">All Audio (5)</button>
+            <button type="button" class="vx-filter-btn" data-audio-filter="neckband">Neckbands (3)</button>
+            <button type="button" class="vx-filter-btn" data-audio-filter="tws">TWS Earbuds (2)</button>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-2" id="audioProductsGrid">
+          <!-- Populated accurately by js/products.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 07 — PREMIUM CHARGING CABLE COLLECTION (11 SKUs)
+         ========================================================= -->
+    <section class="vx-section vx-section-black vx-light vx-theme-white" id="cables">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="vx-collection-header reveal-up">
+          <div>
+            <div class="vx-section-tag">PREMIUM CHARGING CABLES LINEUP • 11 SKUS</div>
+            <h2 class="vx-section-title mb-2">
+              CHARGING <span class="text-vx-red">CABLE COLLECTION</span>
+            </h2>
+            <p class="vx-body-text mb-0">
+              From 45W TPE and 65W Silicon to 100W MAX SuperVOOC and 120W MAX Braided &amp; Smart LED cables.
+            </p>
+          </div>
+        </div>
+
+        <!-- Cable Filter & Live Search Toolbar -->
+        <div class="vx-toolbar reveal-up" data-delay="80">
+          <div class="vx-filter-pills" id="cableFilters" role="group" aria-label="Filter charging cables by wattage">
+            <button type="button" class="vx-filter-btn active" data-watt-filter="all">All Cables (11)</button>
+            <button type="button" class="vx-filter-btn" data-watt-filter="45W">45W (2)</button>
+            <button type="button" class="vx-filter-btn" data-watt-filter="65W">65W (1)</button>
+            <button type="button" class="vx-filter-btn" data-watt-filter="100W">100W (1)</button>
+            <button type="button" class="vx-filter-btn" data-watt-filter="120W">120W (7)</button>
+          </div>
+
+          <div class="vx-search-wrap">
+            <svg class="vx-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="cableSearchInput"
+              class="form-control vx-search-input"
+              placeholder="Search cables (e.g. SuperVOOC, Purple, Type-C, LED, 120W)..."
+              aria-label="Search charging cables"
+            />
+            <button type="button" id="cableSearchClear" class="vx-search-clear d-none" aria-label="Clear cable search">
+              &times;
+            </button>
+          </div>
+        </div>
+
+        <div class="vx-results-bar">
+          <span id="cableResultsCount">Showing 11 of 11 charging cables</span>
+        </div>
+
+        <div class="row g-4" id="cableProductsGrid">
+          <!-- Populated accurately by js/products.js -->
+        </div>
+
+        <div class="vx-empty-state d-none" id="cableEmptyState">
+          <p class="mb-2">No charging cables matched your current search or wattage filter.</p>
+          <button type="button" class="btn vx-btn-outline vx-btn-sm" id="resetCableFiltersBtn">
+            Reset Cable Filters
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 08 — COMPLETE PRODUCT SPECIFICATION TABLE
+         ========================================================= -->
+    <section class="vx-section vx-section-charcoal vx-light vx-theme-tint" id="spec-table">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="vx-collection-header reveal-up">
+          <div>
+            <div class="vx-section-tag">DEALER QUICK-REFERENCE MATRIX • ALL 16 SKUS</div>
+            <h2 class="vx-section-title mb-2">
+              COMPLETE <span class="text-vx-red">SPECIFICATION &amp; MRP TABLE</span>
+            </h2>
+            <p class="vx-body-text mb-0">
+              Official quick-reference specification and MRP table from the VidyutX catalogue. Select any product row to inspect full details.
+            </p>
+          </div>
+        </div>
+
+        <div class="vx-toolbar reveal-up" data-delay="80">
+          <div class="vx-filter-pills" id="tableCategoryFilters" role="group" aria-label="Filter specification table by category">
+            <button type="button" class="vx-filter-btn active" data-table-filter="all">All SKUs (16)</button>
+            <button type="button" class="vx-filter-btn" data-table-filter="audio">Wireless Audio (5)</button>
+            <button type="button" class="vx-filter-btn" data-table-filter="cables">Charging Cables (11)</button>
+            <button type="button" class="vx-filter-btn" data-table-filter="Type-C to Type-C">Type-C to Type-C (3)</button>
+            <button type="button" class="vx-filter-btn" data-table-filter="USB-A to Type-C">USB-A to Type-C (7)</button>
+          </div>
+
+          <div class="vx-search-wrap">
+            <svg class="vx-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="tableSearchInput"
+              class="form-control vx-search-input"
+              placeholder="Search all 16 SKUs by name, interface, spec, or MRP..."
+              aria-label="Search specification table"
+            />
+            <button type="button" id="tableSearchClear" class="vx-search-clear d-none" aria-label="Clear table search">
+              &times;
+            </button>
+          </div>
+        </div>
+
+        <div class="vx-table-shell reveal-up" data-delay="120">
+          <div class="table-responsive">
+            <table class="table vx-spec-table align-middle mb-0">
+              <thead>
+                <tr>
+                  <th scope="col">Product Name</th>
+                  <th scope="col">Category / Interface</th>
+                  <th scope="col">Key Specification / Output</th>
+                  <th scope="col">MRP</th>
+                  <th scope="col">Warranty</th>
+                </tr>
+              </thead>
+              <tbody id="specTableBody">
+                <!-- Populated accurately by js/products.js -->
+              </tbody>
+            </table>
+          </div>
+          <div class="vx-empty-state d-none" id="tableEmptyState">
+            <p class="mb-2">No products found in the specification table for this query.</p>
+            <button type="button" class="btn vx-btn-outline vx-btn-sm" id="resetTableFiltersBtn">
+              Show All 16 Products
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 09 — WARRANTY PROMISE
+         ========================================================= -->
+    <section class="vx-section vx-warranty-section vx-light vx-theme-warm" id="warranty">
+      <div class="vx-warranty-glow" aria-hidden="true"></div>
+      <div class="container-xxl px-3 px-md-4 position-relative z-2">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-5 reveal-up">
+            <div class="vx-warranty-emblem-card">
+              <div class="vx-shield-orbit">
+                <div class="vx-shield-ring vx-ring-1" aria-hidden="true"></div>
+                <div class="vx-shield-ring vx-ring-2" aria-hidden="true"></div>
+                <div class="vx-shield-core">
+                  <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                </div>
+              </div>
+              <div class="vx-warranty-big-num">6-MONTH</div>
+              <div class="vx-warranty-big-sub">NO-QUESTIONS-ASKED REPLACEMENT</div>
+              <div class="vx-warranty-pill">ALL 16 OFFICIAL SKUS COVERED</div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal-up" data-delay="120">
+            <div class="vx-section-tag">WARRANTY PROMISE</div>
+            <h2 class="vx-section-title">
+              SELL WITH CONFIDENCE.<br />
+              <span class="text-vx-red">WE STAND BEHIND EVERY PRODUCT.</span>
+            </h2>
+
+            <p class="vx-lead-text">
+              One of VidyutX's strongest differentiators for retail partners and end customers is a
+              clear, straightforward replacement commitment across the entire catalogue.
+            </p>
+
+            <div class="row g-3 mt-3">
+              <div class="col-md-4">
+                <div class="vx-warranty-feature">
+                  <div class="vx-wf-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                  </div>
+                  <h3>Six-Month Coverage</h3>
+                  <p>All VidyutX premium charging cables and wireless audio products carry a 6-month warranty.</p>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="vx-warranty-feature">
+                  <div class="vx-wf-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                      <path d="M3 3v5h5"></path>
+                      <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path>
+                      <path d="M16 16h5v5"></path>
+                    </svg>
+                  </div>
+                  <h3>No Questions Asked</h3>
+                  <p>Simple, transparent replacement during the applicable warranty period—no unnecessary delays or paperwork.</p>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="vx-warranty-feature">
+                  <div class="vx-wf-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                  </div>
+                  <h3>Built for Confidence</h3>
+                  <p>Designed to build retailer confidence and customer trust ahead of complicated warranty procedures.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 10 — DEALER ADVANTAGE
+         ========================================================= -->
+    <section class="vx-section vx-section-black vx-light vx-theme-white" id="dealer-advantage">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="vx-section-header text-center mx-auto reveal-up">
+          <div class="vx-section-tag">DEALER ADVANTAGE</div>
+          <h2 class="vx-section-title">
+            YOUR TRUSTED PARTNER IN <span class="text-vx-red">MOBILE ACCESSORIES.</span>
+          </h2>
+          <p class="vx-body-text mx-auto vx-max-w-640">
+            Built for Indian retail counters—combining imported hardware quality, shelf-ready
+            packaging, and dependable after-sales support.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-md-6 col-lg-4 reveal-up">
+            <article class="vx-advantage-card">
+              <div class="vx-adv-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <h3>Imported Premium Quality</h3>
+              <p>Carefully sourced mobile accessories built for high-wattage performance, durability, and everyday value.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-up" data-delay="80">
+            <article class="vx-advantage-card">
+              <div class="vx-adv-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                  <path d="M3 6h18"></path>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+              </div>
+              <h3>Retailer-Focused Products</h3>
+              <p>Curated 16-SKU portfolio spanning high-demand charging cables, wireless neckbands, and TWS earbuds.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-up" data-delay="160">
+            <article class="vx-advantage-card">
+              <div class="vx-adv-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                  <path d="M7 7h10"></path>
+                  <path d="M7 12h10"></path>
+                  <path d="M7 17h6"></path>
+                </svg>
+              </div>
+              <h3>Strong Shelf Appeal</h3>
+              <p>Matte-black hanging retail boxes with clear wattage, length, and feature callouts designed to stand out on shelves.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-up" data-delay="80">
+            <article class="vx-advantage-card">
+              <div class="vx-adv-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2v20"></path>
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                </svg>
+              </div>
+              <h3>Reliable Margins</h3>
+              <p>Structured for retail dealer and distributor networks with transparent MRP positioning across every SKU.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-up" data-delay="160">
+            <article class="vx-advantage-card">
+              <div class="vx-adv-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </div>
+              <h3>Transparent After-Sales Support</h3>
+              <p>Simple, responsive warranty replacement without unnecessary delays or complicated procedures.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal-up" data-delay="240">
+            <article class="vx-advantage-card">
+              <div class="vx-adv-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h3>Customer Trust First</h3>
+              <p>Every cable and audio unit is engineered to earn repeat walk-in trust for your retail store.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 11 — DISTRIBUTION NETWORK
+         ========================================================= -->
+    <section class="vx-section vx-section-charcoal vx-light vx-theme-tint" id="distribution">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-5 reveal-up">
+            <div class="vx-section-tag">OFFICIAL MARKET PRESENCE</div>
+            <h2 class="vx-section-title">
+              EXPANDING <span class="text-vx-red">OUR REACH.</span>
+            </h2>
+            <p class="vx-body-text">
+              Starting from Belagavi, Karnataka in February 2023, VidyutX expanded rapidly across
+              Karnataka and Maharashtra before extending its retail distribution footprint into key
+              North and Central Indian markets.
+            </p>
+
+            <!-- Interactive Official Markets List -->
+            <div class="vx-market-list" id="marketList" role="tablist" aria-label="Official VidyutX Distribution Markets">
+              <button type="button" class="vx-market-item active" data-market="karnataka">
+                <span class="vx-market-dot"></span>
+                <span class="vx-market-info">
+                  <strong>Karnataka</strong>
+                  <small>Headquarters — Belagavi City</small>
+                </span>
+                <span class="vx-market-tag">HQ</span>
+              </button>
+
+              <button type="button" class="vx-market-item" data-market="maharashtra">
+                <span class="vx-market-dot"></span>
+                <span class="vx-market-info">
+                  <strong>Maharashtra</strong>
+                  <small>Western Regional Retail Network</small>
+                </span>
+                <span class="vx-market-tag">ACTIVE</span>
+              </button>
+
+              <button type="button" class="vx-market-item" data-market="noida">
+                <span class="vx-market-dot"></span>
+                <span class="vx-market-info">
+                  <strong>Noida, Uttar Pradesh</strong>
+                  <small>Northern Distribution Footprint</small>
+                </span>
+                <span class="vx-market-tag">ACTIVE</span>
+              </button>
+
+              <button type="button" class="vx-market-item" data-market="delhi">
+                <span class="vx-market-dot"></span>
+                <span class="vx-market-info">
+                  <strong>Delhi</strong>
+                  <small>NCR Market Presence</small>
+                </span>
+                <span class="vx-market-tag">ACTIVE</span>
+              </button>
+
+              <button type="button" class="vx-market-item" data-market="mp">
+                <span class="vx-market-dot"></span>
+                <span class="vx-market-info">
+                  <strong>Madhya Pradesh</strong>
+                  <small>Central Indian Market Presence</small>
+                </span>
+                <span class="vx-market-tag">ACTIVE</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal-up" data-delay="120">
+            <div class="vx-map-panel">
+              <div class="vx-map-header">
+                <span class="vx-map-status">
+                  <span class="vx-pulse-dot"></span>
+                  <span>OFFICIAL DISTRIBUTION FOOTPRINT</span>
+                </span>
+                <span class="vx-map-hq-label" id="activeMarketReadout">Karnataka • Belagavi HQ</span>
+              </div>
+
+              <!-- Stylized India-Inspired Distribution Visualization -->
+              <div class="vx-india-viz">
+                <svg viewBox="0 0 600 620" class="vx-india-svg" role="img" aria-label="Stylized India distribution map showing Karnataka, Maharashtra, Madhya Pradesh, Delhi, and Noida Uttar Pradesh">
+                  <defs>
+                    <radialGradient id="vxHubGlow" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#E31E24" stop-opacity="0.45" />
+                      <stop offset="100%" stop-color="#E31E24" stop-opacity="0" />
+                    </radialGradient>
+                    <linearGradient id="vxRouteGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#E31E24" />
+                      <stop offset="100%" stop-color="#F28C28" />
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Subtle Coordinate Grid -->
+                  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+                    <line x1="100" y1="40" x2="100" y2="580" />
+                    <line x1="200" y1="40" x2="200" y2="580" />
+                    <line x1="300" y1="40" x2="300" y2="580" />
+                    <line x1="400" y1="40" x2="400" y2="580" />
+                    <line x1="500" y1="40" x2="500" y2="580" />
+                    <line x1="40" y1="140" x2="560" y2="140" />
+                    <line x1="40" y1="260" x2="560" y2="260" />
+                    <line x1="40" y1="380" x2="560" y2="380" />
+                    <line x1="40" y1="500" x2="560" y2="500" />
+                  </g>
+
+                  <!-- Clean Geometric India Silhouette -->
+                  <path
+                    class="vx-india-outline"
+                    d="M225,52 L272,42 L310,66 L296,102 L334,132 L356,174 L412,208 L474,218 L512,192 L548,214 L524,256 L496,268 L478,244 L444,256 L422,306 L378,348 L334,404 L288,468 L254,536 L228,576 L204,548 L184,484 L158,410 L144,344 L106,306 L74,274 L104,234 L86,192 L134,158 L178,128 L194,88 Z"
+                  />
+
+                  <!-- Distribution Routes from Belagavi HQ (Karnataka) -->
+                  <g class="vx-route-lines">
+                    <path class="vx-route-line" d="M202,430 Q186,392 182,366" />
+                    <path class="vx-route-line" d="M202,430 Q232,350 264,288" />
+                    <path class="vx-route-line" d="M202,430 Q222,292 246,182" />
+                    <path class="vx-route-line" d="M202,430 Q242,298 266,194" />
+                  </g>
+
+                  <!-- HQ Glow -->
+                  <circle cx="202" cy="430" r="46" fill="url(#vxHubGlow)" />
+
+                  <!-- Market Node: Delhi -->
+                  <g class="vx-map-node" data-node="delhi" transform="translate(246, 182)">
+                    <circle class="vx-node-pulse" r="14" />
+                    <circle class="vx-node-core" r="6" />
+                    <text x="-14" y="-14" text-anchor="end" class="vx-node-label">Delhi</text>
+                  </g>
+
+                  <!-- Market Node: Noida, Uttar Pradesh -->
+                  <g class="vx-map-node" data-node="noida" transform="translate(266, 194)">
+                    <circle class="vx-node-pulse" r="14" />
+                    <circle class="vx-node-core" r="6" />
+                    <text x="14" y="-6" class="vx-node-label">Noida, UP</text>
+                  </g>
+
+                  <!-- Market Node: Madhya Pradesh -->
+                  <g class="vx-map-node" data-node="mp" transform="translate(264, 288)">
+                    <circle class="vx-node-pulse" r="14" />
+                    <circle class="vx-node-core" r="6" />
+                    <text x="16" y="4" class="vx-node-label">Madhya Pradesh</text>
+                  </g>
+
+                  <!-- Market Node: Maharashtra -->
+                  <g class="vx-map-node" data-node="maharashtra" transform="translate(182, 366)">
+                    <circle class="vx-node-pulse" r="14" />
+                    <circle class="vx-node-core" r="6" />
+                    <text x="-16" y="4" text-anchor="end" class="vx-node-label">Maharashtra</text>
+                  </g>
+
+                  <!-- HQ Node: Karnataka (Belagavi) -->
+                  <g class="vx-map-node vx-node-hq active" data-node="karnataka" transform="translate(202, 430)">
+                    <circle class="vx-node-pulse" r="18" />
+                    <circle class="vx-node-core" r="8" />
+                    <text x="16" y="5" class="vx-node-label vx-node-label-hq">Karnataka (Belagavi HQ)</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 12 — BECOME A DEALER CTA
+         ========================================================= -->
+    <section class="vx-section vx-cta-section vx-light vx-theme-warm" id="become-dealer">
+      <div class="vx-cta-glow" aria-hidden="true"></div>
+      <div class="container-xxl px-3 px-md-4 position-relative z-2">
+        <div class="vx-cta-box reveal-up">
+          <div class="row align-items-center gy-4">
+            <div class="col-lg-7">
+              <div class="vx-section-tag">PARTNERSHIP &amp; DISTRIBUTION</div>
+              <h2 class="vx-section-title">
+                READY TO GROW WITH <span class="text-vx-red">VIDYUTX?</span>
+              </h2>
+              <p class="vx-lead-text mb-4">
+                Connect with our team for dealer inquiries, distribution opportunities, product
+                information, and support.
+              </p>
+
+              <div class="vx-cta-actions">
+                <a href="tel:+918277300066" class="btn vx-btn-primary vx-btn-lg">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                  <span>Call Our Team</span>
+                </a>
+
+                <a
+                  href="mailto:support@vidyutx.com?subject=VidyutX%20Dealer%20%26%20Distribution%20Inquiry"
+                  class="btn vx-btn-outline vx-btn-lg"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                  <span>Email Us</span>
+                </a>
+
+                <a
+                  href="https://wa.me/918277300066?text=Hello%20VidyutX%20Team%2C%20I%20would%20like%20to%20inquire%20about%20dealer%20and%20distribution%20opportunities."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn vx-btn-whatsapp vx-btn-lg"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                  </svg>
+                  <span>WhatsApp Inquiry</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Interactive Inquiry Composer (No fake backend submission) -->
+            <div class="col-lg-5">
+              <div class="vx-inquiry-card">
+                <h3 class="vx-inquiry-title">Quick Dealer Inquiry Composer</h3>
+                <p class="vx-inquiry-note">
+                  Prepare your inquiry below and send directly via WhatsApp or Email (no backend submission configured on this static site).
+                </p>
+
+                <form id="dealerInquiryForm" novalidate>
+                  <div class="mb-2">
+                    <label for="inqName" class="form-label vx-form-label">Your Name / Store Name</label>
+                    <input type="text" class="form-control vx-form-control" id="inqName" placeholder="e.g. Rajesh Electronics" required />
+                    <div class="invalid-feedback">Please enter your name or store name.</div>
+                  </div>
+                  <div class="row g-2 mb-2">
+                    <div class="col-sm-6">
+                      <label for="inqCity" class="form-label vx-form-label">City / State</label>
+                      <input type="text" class="form-control vx-form-control" id="inqCity" placeholder="e.g. Belagavi, Karnataka" required />
+                      <div class="invalid-feedback">Please enter your city or state.</div>
+                    </div>
+                    <div class="col-sm-6">
+                      <label for="inqInterest" class="form-label vx-form-label">Interest</label>
+                      <select class="form-select vx-form-control" id="inqInterest">
+                        <option value="Full 16-SKU Retail Dealership">Full 16-SKU Lineup</option>
+                        <option value="Premium Charging Cables (11 SKUs)">Charging Cables (11 SKUs)</option>
+                        <option value="Wireless Audio (5 SKUs)">Wireless Audio (5 SKUs)</option>
+                        <option value="Regional Distribution">Regional Distribution</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="inqMessage" class="form-label vx-form-label">Inquiry Notes</label>
+                    <textarea class="form-control vx-form-control" id="inqMessage" rows="2" placeholder="Share product interest or dealership query..." required></textarea>
+                    <div class="invalid-feedback">Please enter a brief message.</div>
+                  </div>
+
+                  <div class="d-flex flex-wrap gap-2">
+                    <button type="submit" data-channel="whatsapp" class="btn vx-btn-whatsapp vx-btn-sm flex-grow-1">
+                      Send on WhatsApp
+                    </button>
+                    <button type="submit" data-channel="email" class="btn vx-btn-outline vx-btn-sm flex-grow-1">
+                      Compose Email
+                    </button>
+                  </div>
+                  <div class="vx-form-status d-none mt-2" id="dealerFormStatus" role="status"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 13 — CONTACT SECTION
+         ========================================================= -->
+    <section class="vx-section vx-section-black vx-light vx-theme-white" id="contact">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="vx-section-header reveal-up">
+          <div class="vx-section-tag">DEALER &amp; CUSTOMER SUPPORT</div>
+          <h2 class="vx-section-title">
+            OFFICIAL <span class="text-vx-red">CONTACT &amp; HEADQUARTERS</span>
+          </h2>
+          <p class="vx-body-text vx-max-w-640">
+            Reach VidyutX India directly for dealer onboarding, bulk orders, product details, and
+            6-month warranty replacement support.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <!-- Phone Card -->
+          <div class="col-md-6 col-lg-3 reveal-up">
+            <div class="vx-contact-card">
+              <div class="vx-contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="vx-contact-label">Phone / WhatsApp</div>
+              <a href="tel:+918277300066" class="vx-contact-value">+91 82773 00066</a>
+              <p class="vx-contact-note">Direct click-to-call for dealer &amp; warranty inquiries.</p>
+              <a href="tel:+918277300066" class="vx-contact-link">Call Now &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Email Card -->
+          <div class="col-md-6 col-lg-3 reveal-up" data-delay="80">
+            <div class="vx-contact-card">
+              <div class="vx-contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="vx-contact-label">Official Support Email</div>
+              <a href="mailto:support@vidyutx.com" class="vx-contact-value">support@vidyutx.com</a>
+              <p class="vx-contact-note">For catalogue orders, dealer inquiries &amp; support.</p>
+              <a href="mailto:support@vidyutx.com" class="vx-contact-link">Send Email &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Address Card -->
+          <div class="col-md-6 col-lg-3 reveal-up" data-delay="160">
+            <div class="vx-contact-card">
+              <div class="vx-contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="vx-contact-label">Headquarters Address</div>
+              <div class="vx-contact-value-sm">
+                Near Oxygen Gym, Shivbasav Nagar,<br />
+                Belagavi City – 590001,<br />
+                Karnataka, India
+              </div>
+              <a href="#distribution" class="vx-contact-link">View Footprint &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Entity & Dealer CTA Card -->
+          <div class="col-md-6 col-lg-3 reveal-up" data-delay="240">
+            <div class="vx-contact-card vx-contact-card-highlight">
+              <div class="vx-contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l8-4v18"></path>
+                  <path d="M19 21V11l-6-4"></path>
+                </svg>
+              </div>
+              <div class="vx-contact-label">Imported &amp; Marketed By</div>
+              <div class="vx-contact-value">VidyutX India</div>
+              <p class="vx-contact-note">Marketed by Globalnext Solutions</p>
+              <a href="#become-dealer" class="btn vx-btn-primary vx-btn-sm w-100 mt-auto">
+                Become a Dealer
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION 14 — PREMIUM FOOTER
+       ========================================================= -->
+  <footer class="vx-footer reveal-up">
+    <div class="container-xxl px-3 px-md-4">
+      <div class="row gy-4 pb-4 vx-footer-top">
+        <!-- Brand Column -->
+        <div class="col-lg-4">
+          <a href="#home" class="vx-footer-brand">
+            <img
+              src="assets/img/logo/vidyutx-logo.png"
+              alt="VIDYUTX Logo"
+              class="vx-footer-logo"
+            />
+          </a>
+          <p class="vx-footer-tagline">FAST. POWERFUL. RELIABLE.</p>
+          <p class="vx-footer-desc">
+            Founded in February 2023 in Belagavi, Karnataka, VidyutX is an Indian mobile accessories
+            brand dealing exclusively in imported premium charging cables, wireless neckbands, and
+            TWS earbuds—built for retail trust and hassle-free customer support.
+          </p>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="vx-footer-heading">Navigation</h3>
+          <ul class="vx-footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#categories">Product Lineup</a></li>
+            <li><a href="#spec-table">Spec &amp; MRP Table</a></li>
+            <li><a href="#distribution">Market Presence</a></li>
+          </ul>
+        </div>
+
+        <!-- Product & Support Links -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <h3 class="vx-footer-heading">Products &amp; Support</h3>
+          <ul class="vx-footer-links">
+            <li><a href="#cables">Charging Cables (11 SKUs)</a></li>
+            <li><a href="#audio">Wireless Audio (5 SKUs)</a></li>
+            <li><a href="#warranty">6-Month Warranty</a></li>
+            <li><a href="#dealer-advantage">Dealer Support</a></li>
+            <li><a href="#become-dealer">Become a Dealer</a></li>
+          </ul>
+        </div>
+
+        <!-- Headquarters & Contact -->
+        <div class="col-md-4 col-lg-3">
+          <h3 class="vx-footer-heading">Contact &amp; HQ</h3>
+          <ul class="vx-footer-contact">
+            <li><strong>VidyutX India</strong></li>
+            <li>Marketed by Globalnext Solutions</li>
+            <li>
+              Near Oxygen Gym, Shivbasav Nagar,<br />
+              Belagavi City – 590001, Karnataka, India
+            </li>
+            <li>
+              <a href="tel:+918277300066">+91 82773 00066</a>
+            </li>
+            <li>
+              <a href="mailto:support@vidyutx.com">support@vidyutx.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="vx-footer-bottom">
+        <p class="mb-0">&copy; 2026 VidyutX. All Rights Reserved.</p>
+        <p class="mb-0 vx-footer-meta">16 Official Retail SKUs &bull; 6-Month No-Questions-Asked Replacement</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PRODUCT DETAIL MODAL
+       ========================================================= -->
+  <div
+    class="modal fade vx-modal"
+    id="productDetailModal"
+    tabindex="-1"
+    aria-labelledby="modalProductTitle"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content vx-modal-content">
+        <div class="modal-header vx-modal-header">
+          <div>
+            <span class="vx-modal-category" id="modalProductCategory">CATEGORY</span>
+            <h2 class="modal-title vx-modal-title" id="modalProductTitle">Product Name</h2>
+          </div>
+          <button
+            type="button"
+            class="btn-close vx-modal-close"
+            data-bs-dismiss="modal"
+            aria-label="Close product details"
+          ></button>
+        </div>
+
+        <div class="modal-body vx-modal-body">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-5">
+              <div class="vx-studio-frame vx-modal-studio-frame">
+                <img src="" alt="" id="modalProductImg" />
+              </div>
+            </div>
+            <div class="col-md-7">
+              <div class="vx-modal-price-row">
+                <div>
+                  <span class="vx-modal-mrp-label">Official MRP</span>
+                  <div class="vx-modal-mrp" id="modalProductMrp">₹0/-</div>
+                </div>
+                <span class="vx-warranty-badge" id="modalProductWarranty">6-Month Warranty</span>
+              </div>
+
+              <div class="vx-modal-badges" id="modalProductBadges"></div>
+
+              <h3 class="vx-modal-spec-heading">Official Technical Specifications</h3>
+              <ul class="vx-modal-specs" id="modalProductSpecs"></ul>
+
+              <div class="vx-modal-actions">
+                <a
+                  href="#"
+                  id="modalWhatsappBtn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn vx-btn-whatsapp flex-grow-1"
+                >
+                  WhatsApp Dealer Inquiry
+                </a>
+                <a
+                  href="#"
+                  id="modalEmailBtn"
+                  class="btn vx-btn-outline flex-grow-1"
+                >
+                  Email Inquiry
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back-to-Top Button with Circular Progress -->
+  <button
+    type="button"
+    class="vx-back-to-top"
+    id="backToTopBtn"
+    aria-label="Back to top"
+  >
+    <svg class="vx-btt-ring" viewBox="0 0 44 44" aria-hidden="true">
+      <circle class="vx-btt-ring-bg" cx="22" cy="22" r="19"></circle>
+      <circle class="vx-btt-ring-progress" id="bttRingProgress" cx="22" cy="22" r="19"></circle>
+    </svg>
+    <svg class="vx-btt-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- VidyutX Modular Vanilla JS -->
+  <script src="js/products.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
